@@ -73,8 +73,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/cost-budget-check",
-        "ref": "v0.7.0",
-        "sha": "6f4e6d36c4e83fc178946df2bc4a81bf90aefc5c"
+        "ref": "v0.7.1",
+        "sha": "c14180d4a34965cbfbb35f3c23b445adb5a06611"
       },
       "displayName": "Cost budget check",
       "description": "Tokens per task and price per token against the brief's budget, within budget or over budget. Step 03: build."
