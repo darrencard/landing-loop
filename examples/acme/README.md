@@ -29,4 +29,4 @@ Only did-it-land sets landed, watch or stalled. The build checks use their own w
 
 ## Versions
 
-Each record names the skill version that wrote it: bet-portfolio-review, decision-record and spec-auditor 0.3.5, cost-budget-check 0.5.0, eval-kit 0.3.7, did-it-land 0.3.6, and release-readiness, customer-signal-digest, postmortem and board-qa-prep 0.3.4. `marketplace.json` pins exactly these releases, each by tag and commit, and the Leader Report at 0.11.1. The Leader Report reads the record and writes none of it.
+Each record names the skill version that wrote it: bet-portfolio-review, decision-record and spec-auditor 0.3.5, cost-budget-check 0.6.0, eval-kit 0.3.7, did-it-land 0.3.6, and release-readiness, customer-signal-digest, postmortem and board-qa-prep 0.3.4. `marketplace.json` pins exactly these releases, each by tag and commit, and the Leader Report at 0.11.1. The Leader Report reads the record and writes none of it.
