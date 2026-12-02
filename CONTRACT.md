@@ -75,7 +75,7 @@ Anything a leader reads renders as one self-contained HTML page in the Leader Re
 | Figure or check | Owner | Everyone else |
 |---|---|---|
 | Cost per task, tokens per task, price per token | cost-budget-check (`cost`) | eval-kit reads `cost` and cites it. With no `cost` key it says "cost not checked: run cost-budget-check" and prints no cost figure |
-| Pass rate, autonomy rate | eval-kit (`evals`) | Others read `evals` |
+| Pass rate, every-run rate (cases passing all k runs, from 0.4.0), autonomy rate | eval-kit (`evals`) | Others read `evals` |
 | Brief completeness (is each part of the brief present) | `landing_brief.py`, vendored byte-identical (sha256 `2d13573543c74ebe…`) | spec-auditor and bet-portfolio-review both call the parser's own check and add no keyword list of their own for brief parts. spec-auditor checks the spec against the brief; bet-portfolio-review checks the portfolio of briefs |
 | Landed, watch or stalled | did-it-land (`landed`) | Others print it, never compute it |
 | Open decisions | decision-record | Writes the Leader Report's decision format so the report's decision slide reads it unchanged |
