@@ -62,8 +62,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/release-readiness",
-        "ref": "v0.3.4",
-        "sha": "ea6173016b288f5ed3401bc32d88a07949c03e84"
+        "ref": "v0.3.5",
+        "sha": "507ebf34d93c15f293f99dbb43c195cd746dff58"
       },
       "displayName": "Release readiness",
       "description": "Ready to ship or hold, check by check. Step 03: build."
