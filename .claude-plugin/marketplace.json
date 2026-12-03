@@ -117,8 +117,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/postmortem",
-        "ref": "v0.3.4",
-        "sha": "3a7e7d50be902d9fec99df2d78f4124237b90b3b"
+        "ref": "v0.3.5",
+        "sha": "0a70ae2e365874011aba391d29c0bef506862b19"
       },
       "displayName": "Postmortem",
       "description": "What changed, with evidence, and one owner per fix. Step 04: learn."
