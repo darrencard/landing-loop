@@ -95,8 +95,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/did-it-land",
-        "ref": "v0.3.6",
-        "sha": "72015d2155fd6ac21b0e0b5aece91d4094a7310c"
+        "ref": "v0.3.7",
+        "sha": "210e4752f45c68e903f08b8e7a908399674dac79"
       },
       "displayName": "Did it land?",
       "description": "Landed, watch or stalled from your own metric data. Step 04: learn."
