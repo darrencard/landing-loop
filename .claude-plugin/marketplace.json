@@ -84,11 +84,11 @@
       "source": {
         "source": "github",
         "repo": "darrencard/eval-kit",
-        "ref": "v0.3.7",
-        "sha": "93bd840aede5d201d4021fe1f1cb330b13ed4e58"
+        "ref": "v0.4.0",
+        "sha": "c7ad250b2a1c315837e6a61f8447ae996307c2ec"
       },
       "displayName": "Eval kit",
-      "description": "Pass rate and autonomy rate for one AI feature. Step 03: build."
+      "description": "Pass rate, every-run rate and autonomy rate for one AI feature. Step 03: build."
     },
     {
       "name": "did-it-land",
