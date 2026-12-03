@@ -128,8 +128,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/board-qa-prep",
-        "ref": "v0.3.4",
-        "sha": "e3781e8abbf115c4df3528b58d79eee726a4ea1c"
+        "ref": "v0.3.5",
+        "sha": "00eac3264868d81718fe70429748bf3ce74c096a"
       },
       "displayName": "Board Q&A prep",
       "description": "The board's likely questions, answered from the record or open. Step 05: report."
