@@ -106,8 +106,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/customer-signal-digest",
-        "ref": "v0.3.4",
-        "sha": "06e622d2f081be08f3967303587ce9e86a8eed55"
+        "ref": "v0.3.5",
+        "sha": "00ccb345cde92ff1556020373395feb1f62ed2b7"
       },
       "displayName": "Customer signal digest",
       "description": "Whether customers still raise the problem. Step 04: learn."
