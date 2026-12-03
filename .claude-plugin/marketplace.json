@@ -51,8 +51,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/spec-auditor",
-        "ref": "v0.3.5",
-        "sha": "8629d3bb93253f27fc5a808640c70027523b6ef4"
+        "ref": "v0.3.6",
+        "sha": "5fa05e6b93e2b20499cea38b3ef7613da4733979"
       },
       "displayName": "Spec auditor",
       "description": "Checks a PRD against its landing brief, pass or hold. Step 02: spec."
