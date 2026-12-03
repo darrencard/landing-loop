@@ -29,8 +29,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/bet-portfolio-review",
-        "ref": "v0.3.5",
-        "sha": "d00e36c58016704a44d98fe7f6870027ab8faa2a"
+        "ref": "v0.3.6",
+        "sha": "e16b7c68fe5747c39c7baf32fbd0df606862f752"
       },
       "displayName": "Bet portfolio review",
       "description": "Scores the roadmap against each bet's landing brief. Step 01: decide."
