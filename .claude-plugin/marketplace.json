@@ -18,8 +18,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/product-engineering-update",
-        "ref": "v0.11.1",
-        "sha": "6e0e922fbd1afc0165752282713ecfa94b96c5c4"
+        "ref": "v0.11.2",
+        "sha": "3f1b69ef4ab882032037d4d64923f0ca0bb66cd8"
       },
       "displayName": "Product & Technology Leader Report",
       "description": "Board, leadership and all-staff update with an evidence ledger. Step 05: report."
@@ -51,8 +51,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/spec-auditor",
-        "ref": "v0.3.6",
-        "sha": "5fa05e6b93e2b20499cea38b3ef7613da4733979"
+        "ref": "v0.3.7",
+        "sha": "b918bf3a0ceb7d12cd9fa3b18ff8973d444b3de4"
       },
       "displayName": "Spec auditor",
       "description": "Checks a PRD against its landing brief, pass or hold. Step 02: spec."
@@ -139,8 +139,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/team-operations-read",
-        "ref": "v0.3.4",
-        "sha": "774d4d2d017247c6a47385f9b4794b3d0ed8d36b"
+        "ref": "v0.3.5",
+        "sha": "796d021cacea11394fbd8e0c46ef709ba98a2918"
       },
       "displayName": "Team operations read",
       "description": "How the team works, against Team Operations. For the team."
