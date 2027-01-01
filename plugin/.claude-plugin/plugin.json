@@ -1,12 +1,13 @@
 {
   "name": "landing-loop",
-  "version": "0.4.9",
-  "description": "One install for all 13 Landing Loop skills: eleven that take a bet from landing brief to board update, and two that read the team.",
+  "version": "0.5.0",
+  "description": "One install for all 14 Landing Loop skills: one that decides whether a request is worth building, eleven that take a bet from landing brief to board update, and two that read the team.",
   "author": {
     "name": "Dacard"
   },
   "license": "MIT",
   "dependencies": [
+    "product-discovery",
     "product-engineering-update",
     "bet-portfolio-review",
     "decision-record",

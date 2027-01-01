@@ -19,10 +19,11 @@ That installs every skill marked "in the bundle" below. Restart Claude Code, the
 
 ## The loop
 
-Eleven skills share one brief and one record per bet, the Product & Technology Leader Report among them. Two more, below, read the team. Thirteen in all.
+Eleven skills share one brief and one record per bet, the Product & Technology Leader Report among them. One comes before them and decides whether there should be a brief at all. Two more, below, read the team. Fourteen in all.
 
 | Step | Skill | What it does | Record key | In the bundle |
 |---|---|---|---|---|
+| Before 00 | product-discovery | Takes a client request to fund, trial, wait or stop, with a question to ask the room at each step. Writes the landing brief when the call is to go ahead | none | yes |
 | 00 Brief | Leader Report's landing-brief skill | Writes the landing brief every step reads | `brief` | yes |
 | 01 Decide | bet-portfolio-review | Scores the roadmap against each bet's brief | `portfolio` | yes |
 | 01 Decide | decision-record | Logs each call with who decided and their words: open, decided, dropped, waiting longer than usual or past due | `decisions` | yes |

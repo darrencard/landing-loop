@@ -1,14 +1,15 @@
 ---
 name: landing-loop
-description: Routes a product or engineering leader to the right Landing Loop step. Use when someone asks where to start, which Dacard skill to use, or how to take a bet from landing brief to board update.
+description: Routes a product or engineering leader to the right Landing Loop step. Use when someone asks where to start, which Dacard skill to use, or how to take a request or a bet from first ask to board update.
 ---
 
 # Landing Loop
 
-Eleven skills share one landing brief and one loop record (`landing/<bet>.json`). Each writes only its own key and reads only the keys before it; the Leader Report reads the whole record. Two team skills sit outside the loop.
+Eleven skills share one landing brief and one loop record (`landing/<bet>.json`). Each writes only its own key and reads only the keys before it; the Leader Report reads the whole record. product-discovery comes before the brief and writes no key. Two team skills sit outside the loop.
 
 | Step | Use when | Skill |
 |---|---|---|
+| Before 00 | A client or a leader asks for something, and nobody has checked it's worth building | product-discovery |
 | 00 Brief | A bet has no landing brief yet | the Leader Report's landing-brief skill |
 | 01 Decide | The roadmap needs scoring against its briefs | bet-portfolio-review |
 | 01 Decide | A call needs logging with who made it, or open calls are waiting | decision-record |
@@ -26,4 +27,4 @@ Eleven skills share one landing brief and one loop record (`landing/<bet>.json`)
 
 Only did-it-land sets landed, watch or stalled. Every other skill prints it and uses its own check words: meets target or below target (eval-kit), within budget or over budget (cost-budget-check), ready to ship or hold (release-readiness), pass or hold (spec-auditor), problem still raised or not raised (customer-signal-digest), answered or open (board-qa-prep).
 
-Start where the person is. With no brief yet, start at 00 and write the brief with the Leader Report's landing-brief skill, then 01 Decide. Name the next step when a step finishes.
+Start where the person is. With a request nobody has tested, start with product-discovery. With a bet already decided and no brief yet, start at 00 and write the brief with the Leader Report's landing-brief skill, then 01 Decide. Name the next step when a step finishes.
