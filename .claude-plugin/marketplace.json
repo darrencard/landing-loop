@@ -19,7 +19,7 @@
         "source": "github",
         "repo": "darrencard/product-discovery",
         "ref": "v0.1.0",
-        "sha": "6c6e591bbd478d4c65ccb1e8e3c347cdbcfd06b7"
+        "sha": "e07dc0a3249cd01fe39a5fb454f0565182418e45"
       },
       "displayName": "Product discovery",
       "description": "Decides whether a request is worth building, with a question for the room at each step. Before step 00."
