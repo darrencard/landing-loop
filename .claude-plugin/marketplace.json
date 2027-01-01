@@ -4,14 +4,25 @@
     "name": "Dacard"
   },
   "metadata": {
-    "description": "The Landing Loop: Claude skills that take a bet from landing brief to board update, with every figure computed in code and sourced."
+    "description": "The Landing Loop: Claude skills that take a bet from client request to landing brief to board update, with every figure computed in code and sourced."
   },
   "plugins": [
     {
       "name": "landing-loop",
       "source": "./plugin",
       "displayName": "Landing Loop",
-      "description": "One install for all 13 skills, from landing brief to board update."
+      "description": "One install for all 14 skills, from client request to board update."
+    },
+    {
+      "name": "product-discovery",
+      "source": {
+        "source": "github",
+        "repo": "darrencard/product-discovery",
+        "ref": "v0.1.0",
+        "sha": "e07dc0a3249cd01fe39a5fb454f0565182418e45"
+      },
+      "displayName": "Product discovery",
+      "description": "Decides whether a request is worth building, with a question for the room at each step. Before step 00."
     },
     {
       "name": "product-engineering-update",

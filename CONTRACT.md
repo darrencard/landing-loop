@@ -1,9 +1,10 @@
-# Landing Loop contract, November 2026
+# Landing Loop contract, January 2027
 
-Eleven skills, the Product & Technology Leader Report among them, work as one loop on one landing brief. Two team skills sit outside it. Set 2026-11-26. Each skill keeps its own repo; this file is what they share.
+Eleven skills, the Product & Technology Leader Report among them, work as one loop on one landing brief. One skill, product-discovery, comes before it. Two team skills sit outside it. Set 2026-11-26; product-discovery added 2027-01-01. Each skill keeps its own repo; this file is what they share.
 
 | Step | Skill | Reads | Writes (its key in the loop record) |
 |---|---|---|---|
+| Before 00 | product-discovery | a client's request or brief | no key: it writes the landing brief |
 | 01 Decide | bet-portfolio-review | briefs, roadmap | `portfolio` |
 | 01 Decide | decision-record | brief, `portfolio` | `decisions` |
 | 02 Spec | spec-auditor | brief, spec | `spec` |
@@ -31,6 +32,8 @@ Check words, so status words stay did-it-land's (set 2026-11-26):
 | board-qa-prep | answered or open for each likely question |
 
 Acme people are roles, never invented names, in every sample (loop and team). The quote-drafting bet, which every sample follows, uses four: Head of Product, Quoting squad (decides the next step, as the brief says); Lead, Quoting squad; Tech lead, Quoting squad; Product manager, Quoting squad. Acme's other bets use the same forms for their own squad (Head of Product, Payments squad; Lead, Payments squad). A decider is a person's name or a role scoped to one team, written "<role>, <team>" (decision-record's rule).
+
+Before the loop: product-discovery decides whether a bet should have a brief. Its calls are fund, trial, wait and stop. Fund and trial write a landing brief in the one format below, checked by the one parser. Wait and stop write none. It writes no record key, because the record starts from the brief. Set 2027-01-01.
 
 ## The brief
 
@@ -77,5 +80,6 @@ Anything a leader reads renders as one self-contained HTML page in the Leader Re
 | Cost per task, tokens per task, price per token | cost-budget-check (`cost`) | eval-kit reads `cost` and cites it. With no `cost` key it says "cost not checked: run cost-budget-check" and prints no cost figure |
 | Pass rate, every-run rate (cases passing all k runs, from 0.4.0), autonomy rate | eval-kit (`evals`) | Others read `evals` |
 | Brief completeness (is each part of the brief present) | `landing_brief.py`, vendored byte-identical (sha256 `2d13573543c74ebe…`) | spec-auditor and bet-portfolio-review both call the parser's own check and add no keyword list of their own for brief parts. spec-auditor checks the spec against the brief; bet-portfolio-review checks the portfolio of briefs |
+| Cost per accepted result, an estimate made before a build | product-discovery (on its proposal page, in no key) | Nobody reads it as measured cost. Once the feature runs, cost-budget-check owns cost |
 | Landed, watch or stalled | did-it-land (`landed`) | Others print it, never compute it |
 | Open decisions | decision-record | Writes the Leader Report's decision format so the report's decision slide reads it unchanged |
