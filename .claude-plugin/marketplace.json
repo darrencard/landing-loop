@@ -18,8 +18,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/product-discovery",
-        "ref": "v0.1.0",
-        "sha": "e07dc0a3249cd01fe39a5fb454f0565182418e45"
+        "ref": "v0.1.2",
+        "sha": "7b3dd50e05ee65ad72ad6ef7d40e29a7be7dc70f"
       },
       "displayName": "Product discovery",
       "description": "Decides whether a request is worth building, with a question for the room at each step. Before step 00."
@@ -29,8 +29,8 @@
       "source": {
         "source": "github",
         "repo": "darrencard/product-engineering-update",
-        "ref": "v0.11.2",
-        "sha": "3f1b69ef4ab882032037d4d64923f0ca0bb66cd8"
+        "ref": "v0.12.0",
+        "sha": "c8d884a1f627c58d41cc3a344b94618accb548b0"
       },
       "displayName": "Product & Technology Leader Report",
       "description": "Board, leadership and all-staff update with an evidence ledger. Step 05: report."
